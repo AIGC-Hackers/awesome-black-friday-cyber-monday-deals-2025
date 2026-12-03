@@ -36,17 +36,17 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for requirements and details.
 - 🔖 **Bookmark** → Quick access during Black Friday week
 - 🐦 **Follow on X** → Real-time updates (coming soon)
 
-**Updated**: November 18, 2025 | **Total Deals**: 7 (Growing daily!)
+**Updated**: December 3, 2026 | **Total Deals**: 8 (Growing daily!)
 
 ---
 
 ## 🎯 Live Deals (Updated Daily)
 
-**Current Count**: 7 verified deals | Last updated: Nov 18, 2025
+**Current Count**: 8 verified deals | Last updated: Dec 3, 2026
 
 ### Categories
 
-- [👨‍💻 Developer Tools (1)](#-developer-tools)
+- [👨‍💻 Developer Tools (2)](#-developer-tools)
 - [🔐 Security & Privacy Tools (1)](#-security--privacy-tools)
 - [💼 Business & Finance Tools (1)](#-business--finance-tools)
 - [🔥 Productivity Tools (1)](#-productivity-tools)
@@ -60,6 +60,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for requirements and details.
 |  | Name | Description | Discount Code & Terms |
 | -- | ---| ------ | ------ |
 |  ⭐ | [TMetric](https://tmetric.com/black-friday) | Professional time tracking software for teams and freelancers. Track billable hours, generate reports, and manage projects efficiently. | 30% + 20% OFF annual plans with code **BF2025**. Valid until Dec 3, 2025 |
+
+### 🧩 AI App Builder
+
+|  | Name | Description | Discount Code & Terms |
+| -- | ---| ------ | ------ |
+|  🔥 | [Taskade Genesis](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app for CRMs, client portals, invoice trackers, or booking pages. Taskade EVE runs agents and automations in the workspace. | 30% OFF the first invoice on yearly plans with code **CYBER** for new subscribers. Valid until Dec 31, 2026, 11:59 PM Pacific. Redeem at [taskade.com/pricing](https://www.taskade.com/pricing) — type CYBER on the payment page at checkout. Yearly plans qualify; monthly Starter, Pro, and Business do not. Not Enterprise or one-time license. 500 uses. |
 
 [⬆️ Go to Top](#table-of-contents)
 
